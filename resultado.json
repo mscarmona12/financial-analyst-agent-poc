@@ -1,0 +1,282 @@
+{
+    "19990406000171": {
+        "cnpj": 19990406000171,
+        "pedidos": [
+            {
+                "identificador_boleto": 3785,
+                "pedido": "PED-139",
+                "valor": "2.075,00",
+                "data_emissao": "15/08/2025",
+                "prazo": 7,
+                "data_vencimento": "22/08/2025",
+                "data_pagamento": "22/08/2025",
+                "valor_pago": "2.075,00"
+            },
+            {
+                "identificador_boleto": 8554,
+                "pedido": "PED-497",
+                "valor": "1.367,00",
+                "data_emissao": "07/03/2025",
+                "prazo": 30,
+                "data_vencimento": "06/04/2025",
+                "data_pagamento": "08/04/2025",
+                "valor_pago": "1.368,81"
+            },
+            {
+                "identificador_boleto": 9095,
+                "pedido": "PED-712",
+                "valor": "5.989,00",
+                "data_emissao": "01/10/2025",
+                "prazo": 30,
+                "data_vencimento": "31/10/2025",
+                "data_pagamento": "31/10/2025",
+                "valor_pago": "5.989,00"
+            },
+            {
+                "identificador_boleto": 4158,
+                "pedido": "PED-216",
+                "valor": "13.559,00",
+                "data_emissao": "05/06/2025",
+                "prazo": 30,
+                "data_vencimento": "05/07/2025",
+                "data_pagamento": "05/07/2025",
+                "valor_pago": "13.559,00"
+            },
+            {
+                "identificador_boleto": 3565,
+                "pedido": "PED-501",
+                "valor": "6.734,00",
+                "data_emissao": "19/03/2025",
+                "prazo": 30,
+                "data_vencimento": "18/04/2025",
+                "data_pagamento": "18/04/2025",
+                "valor_pago": "6.734,00"
+            },
+            {
+                "identificador_boleto": 3731,
+                "pedido": "PED-659",
+                "valor": "7.664,00",
+                "data_emissao": "30/04/2025",
+                "prazo": 30,
+                "data_vencimento": "30/05/2025",
+                "data_pagamento": "01/06/2025",
+                "valor_pago": "7.674,12"
+            }
+        ]
+    },
+    "26360463000181": {
+        "cnpj": 26360463000181,
+        "pedidos": [
+            {
+                "identificador_boleto": 2373,
+                "pedido": "PED-886",
+                "valor": "8.977,00",
+                "data_emissao": "13/07/2025",
+                "prazo": 30,
+                "data_vencimento": "12/08/2025",
+                "data_pagamento": "13/08/2025",
+                "valor_pago": "8.982,93"
+            },
+            {
+                "identificador_boleto": 6276,
+                "pedido": "PED-927",
+                "valor": "5.596,00",
+                "data_emissao": "27/09/2025",
+                "prazo": 7,
+                "data_vencimento": "04/10/2025",
+                "data_pagamento": "06/10/2025",
+                "valor_pago": "5.603,39"
+            },
+            {
+                "identificador_boleto": 6411,
+                "pedido": "PED-905",
+                "valor": "770,00",
+                "data_emissao": "22/03/2025",
+                "prazo": 30,
+                "data_vencimento": "21/04/2025",
+                "data_pagamento": "22/04/2025",
+                "valor_pago": "770,51"
+            },
+            {
+                "identificador_boleto": 7778,
+                "pedido": "PED-616",
+                "valor": "7.694,00",
+                "data_emissao": "10/09/2025",
+                "prazo": 7,
+                "data_vencimento": "17/09/2025",
+                "data_pagamento": "19/09/2025",
+                "valor_pago": "7.704,16"
+            },
+            {
+                "identificador_boleto": 6805,
+                "pedido": "PED-298",
+                "valor": "3.009,00",
+                "data_emissao": "20/09/2025",
+                "prazo": 7,
+                "data_vencimento": "27/09/2025",
+                "data_pagamento": "28/09/2025",
+                "valor_pago": "3.010,99"
+            }
+        ]
+    },
+    "44460735000125": {
+        "cnpj": 44460735000125,
+        "pedidos": [
+            {
+                "identificador_boleto": 5542,
+                "pedido": "PED-700",
+                "valor": "10.761,00",
+                "data_emissao": "15/10/2025",
+                "prazo": 30,
+                "data_vencimento": "14/11/2025",
+                "data_pagamento": "14/11/2025",
+                "valor_pago": "10.761,00"
+            },
+            {
+                "identificador_boleto": 8178,
+                "pedido": "PED-740",
+                "valor": "7.632,00",
+                "data_emissao": "16/03/2025",
+                "prazo": 30,
+                "data_vencimento": "15/04/2025",
+                "data_pagamento": "16/04/2025",
+                "valor_pago": "7.637,04"
+            },
+            {
+                "identificador_boleto": 4469,
+                "pedido": "PED-360",
+                "valor": "7.374,00",
+                "data_emissao": "18/04/2025",
+                "prazo": 30,
+                "data_vencimento": "18/05/2025",
+                "data_pagamento": "20/05/2025",
+                "valor_pago": "7.383,74"
+            },
+            {
+                "identificador_boleto": 225,
+                "pedido": "PED-794",
+                "valor": "12.672,00",
+                "data_emissao": "07/01/2025",
+                "prazo": 7,
+                "data_vencimento": "14/01/2025",
+                "data_pagamento": "16/01/2025",
+                "valor_pago": "12.688,74"
+            }
+        ]
+    },
+    "63601064000162": {
+        "cnpj": 63601064000162,
+        "pedidos": [
+            {
+                "identificador_boleto": 9994,
+                "pedido": "PED-858",
+                "valor": "10.330,00",
+                "data_emissao": "26/04/2025",
+                "prazo": 7,
+                "data_vencimento": "03/05/2025",
+                "data_pagamento": "03/05/2025",
+                "valor_pago": "10.330,00"
+            },
+            {
+                "identificador_boleto": 989,
+                "pedido": "PED-225",
+                "valor": "9.670,00",
+                "data_emissao": "02/03/2025",
+                "prazo": 7,
+                "data_vencimento": "09/03/2025",
+                "data_pagamento": "09/03/2025",
+                "valor_pago": "9.670,00"
+            },
+            {
+                "identificador_boleto": 8596,
+                "pedido": "PED-208",
+                "valor": "11.432,00",
+                "data_emissao": "29/07/2025",
+                "prazo": 7,
+                "data_vencimento": "05/08/2025",
+                "data_pagamento": "06/08/2025",
+                "valor_pago": "11.439,55"
+            },
+            {
+                "identificador_boleto": 9839,
+                "pedido": "PED-225",
+                "valor": "2.916,00",
+                "data_emissao": "24/03/2025",
+                "prazo": 7,
+                "data_vencimento": "31/03/2025",
+                "data_pagamento": "31/03/2025",
+                "valor_pago": "2.916,00"
+            },
+            {
+                "identificador_boleto": 7102,
+                "pedido": "PED-556",
+                "valor": "4.216,00",
+                "data_emissao": "11/08/2025",
+                "prazo": 30,
+                "data_vencimento": "10/09/2025",
+                "data_pagamento": "10/09/2025",
+                "valor_pago": "4.216,00"
+            }
+        ]
+    },
+    "90105974000179": {
+        "cnpj": 90105974000179,
+        "pedidos": [
+            {
+                "identificador_boleto": 4823,
+                "pedido": "PED-444",
+                "valor": "8.804,00",
+                "data_emissao": "08/08/2025",
+                "prazo": 7,
+                "data_vencimento": "15/08/2025",
+                "data_pagamento": "16/08/2025",
+                "valor_pago": "8.809,81"
+            }
+        ]
+    },
+    "95425842000192": {
+        "cnpj": 95425842000192,
+        "pedidos": [
+            {
+                "identificador_boleto": 7687,
+                "pedido": "PED-200",
+                "valor": "1.471,00",
+                "data_emissao": "17/08/2025",
+                "prazo": 7,
+                "data_vencimento": "24/08/2025",
+                "data_pagamento": "24/08/2025",
+                "valor_pago": "1.471,00"
+            },
+            {
+                "identificador_boleto": 2602,
+                "pedido": "PED-906",
+                "valor": "12.789,00",
+                "data_emissao": "13/10/2025",
+                "prazo": 7,
+                "data_vencimento": "20/10/2025",
+                "data_pagamento": "20/10/2025",
+                "valor_pago": "12.789,00"
+            },
+            {
+                "identificador_boleto": 8897,
+                "pedido": "PED-920",
+                "valor": "12.673,00",
+                "data_emissao": "19/05/2025",
+                "prazo": 30,
+                "data_vencimento": "18/06/2025",
+                "data_pagamento": "19/06/2025",
+                "valor_pago": "12.681,37"
+            },
+            {
+                "identificador_boleto": 9553,
+                "pedido": "PED-903",
+                "valor": "13.733,00",
+                "data_emissao": "11/05/2025",
+                "prazo": 7,
+                "data_vencimento": "18/05/2025",
+                "data_pagamento": "20/05/2025",
+                "valor_pago": "13.751,14"
+            }
+        ]
+    }
+}
